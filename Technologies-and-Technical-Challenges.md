@@ -13,3 +13,9 @@
 * Heroku
 
 tone.js library
+
+* Syncing music with animations
+* Multiplayer aspect, syncing multiple player's actions
+* Combining all the player's inputs into one music file
+* Converting data into sound
+* Being able to use the tone.js library and integrate it into the React/Redux cycle
