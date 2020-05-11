@@ -1,1 +1,3 @@
-Welcome to the harmony wiki!
+Being able to make music online with other people. 
+
+
